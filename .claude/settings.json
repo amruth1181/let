@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.14/bin/python3.14 -m site)",
+      "Bash(.venv/bin/python -c \"import dlthub, dlt; print\\('dlthub', dlthub.__version__ if hasattr\\(dlthub,'__version__'\\) else 'ok'\\); print\\('from:', dlthub.__file__\\)\")",
+      "Bash(.venv/bin/dlt pipeline *)"
+    ]
+  }
+}
